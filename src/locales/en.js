@@ -23,7 +23,7 @@ const en = {
       'guest@nick-t.net:~$ startx'
     ],
     bootComplete: '[  OK  ] Loading desktop environment...',
-    role: 'Systems & AI Platform Engineer',
+    role: 'Systems & DevOps Engineer',
     howToNavigate: '🖥️ How to Navigate This Portfolio',
     navDock: 'Navigation',
     navDockDesc: 'Launch apps via desktop icons, top-left Activities menu, or the responsive side dock',
@@ -41,7 +41,7 @@ const en = {
   },
   topbar: { activities: 'Activities' },
   desktop: {
-    footerRole: 'Systems & AI Platform Engineer — Cloud-Native & Data Enablement Infrastructure',
+    footerRole: 'Systems & DevOps Engineer — Cloud · DevOps · ML Platform Infrastructure',
     about: 'About', experience: 'Experience', skills: 'Skills', terminal: 'Terminal', contact: 'Contact',
     copyright: '© 2026 Nicolas Teixeira — nick-t.net',
     tooltipLink: 'Click to open · Drag to move', tooltipApp: 'Click to launch · Drag to move'
@@ -61,15 +61,15 @@ const en = {
   resume: {
     print: '🖨️ Print / Save as PDF',
     profSummaryTitle: 'Professional Summary',
-    profSummary: 'Systems & Platform Engineer with 5+ years architecting enterprise cloud infrastructure, high-throughput data integration feeds, and GPU-accelerated AI/ML platforms. Experienced in containerized workflow orchestration (Docker/Kubernetes), automated data pipelines, and AI enablement for real-time operational environments. Proven track record leading multi-million dollar infrastructure programs ($30M+) across AWS/Azure, optimizing transactional and analytical data feeds, and deploying production LLM/Vision inference pipelines.',
+    profSummary: 'Systems & DevOps Engineer with 5+ years designing enterprise-grade, cloud-native infrastructure and GPU-accelerated environments for aviation and financial services. Orchestrates multi-million dollar infrastructure programs ($30M+) supporting global airlines (Delta, United) and airports. Highly skilled in Kubernetes orchestration, hybrid cloud migrations, high-efficiency AI/ML inference serving, zero-trust security, and infrastructure-as-code automation. Built for remote autonomy and cross-functional leadership.',
     skillsTitle: 'Technical Skills',
     skills: {
       cloud: 'Cloud & Platform', cloudDesc: 'AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), VMware, Terraform, Ansible, FinOps',
       containers: 'Containers, OS & Virt', containersDesc: 'Kubernetes (EKS, AKS, Helm, kubectl, k9s, Lens IDE, Traefik, NGINX Ingress, MetalLB), Podman, Docker, Proxmox VE, LXC, Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough',
-      cicd: 'CI/CD & Tools', cicdDesc: 'Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA)',
-      os: 'AI/ML & Data', osDesc: 'GPU Virtualization (NVIDIA CUDA/vGPU, LXC GPU Sharing), Model Inference (vLLM, SGLang, LiteLLM, llama.cpp, MLX), Computer Vision (Object Detection), Python (ETL, Pandas, Data Validation), Apache Airflow, Vector & Relational Storage, Docker/Kubernetes Model Deployment',
+      cicd: 'CI/CD & Tools', cicdDesc: 'Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA), Terraform, Ansible',
+      os: 'Operating Systems', osDesc: 'Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough, Windows Server',
       net: 'Security & Net', netDesc: 'Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, network segmentation',
-      mon: 'Observability', monDesc: 'Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch',
+      mon: 'Observability & Monitoring', monDesc: 'Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch',
       db: 'Languages, DBs & APIs', dbDesc: 'Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, API Design & Integration',
       prog: 'Programming & Logic', progDesc: 'Python, Java, JavaScript, React, HTML/CSS, Bash, PowerShell, SQL',
       tools: 'Collaboration & Tools', toolsDesc: 'Git, Jira, Confluence, ServiceNow, Agile/Scrum'
@@ -81,14 +81,13 @@ const en = {
         bullets: [
           'Directed technical execution of a $30M+ infrastructure program for United Airlines, architecting resilient real-time solutions supporting flight operations and turnaround optimization across major international hubs.',
           'Led migrations from on-premises systems to AWS using Terraform; architected custom VPC topologies, Transit Gateway, Route 53 routing, and hybrid connectivity (Direct Connect) applying Least Privilege/RBAC access principles and IAM roles to ensure compliance, high availability, and FinOps cost allocation.',
-          'Developed an edge-based computer vision proof-of-concept (POC) using Python and containerized inference pipelines to automate aircraft type classification and apron status monitoring, streaming prediction metadata to operational dashboards via REST/MQTT.',
           'Architected and packaged a containerized Kubernetes-based testing environment (WSL, Podman, Ansible) to enable standardized local deployments for distributed customer teams, reducing configuration drift.',
           'Designed Keycloak identity layer with SAML/LDAP protocols and SSSD/Kerberos integration to connect Active Directory instances, securing enterprise single sign-on (SSO).',
           'Delivered advanced technical training and system handovers to airport operators and air traffic control staff for SmartDock automated parking systems.',
           'Mentored and trained internal engineering teams on Kubernetes administration, deep observability stacks (Prometheus, Grafana, Loki), and structured incident response playbooks.',
           'Architected and deployed a ruggedized, edge-computing 5G remote monitoring solution at Nice Airport, utilizing mini-PCs and Tailscale reverse proxies to achieve 99.9% uptime over a 12-month pilot.',
           'Automated Azure virtual infrastructure provisioning via GitHub Actions and PowerShell, implementing schedule-based teardowns and FinOps practices that reduced non-production cloud spend by 30%.',
-          'Built automated Python integration and validation pipelines for real-time Airport Operational Database (AODB) feeds, ensuring strict data integrity and reliable data synchronization across airline platforms (Delta/United).'
+          'Built automated integration testing frameworks (using Postman/Newman) for real-time Airport Operational Database (AODB) feeds, validating mission-critical integrations (FAT/SAT) for Delta and United.'
         ]
       },
       {
@@ -138,8 +137,8 @@ const en = {
     projectsDesc: 'A selection of projects showcasing expertise in infrastructure automation, cloud deployment, and systems engineering',
     about: {
       profMode: 'Professional', persMode: 'Personal',
-      profTitle: 'Systems & AI Platform Engineer',
-      profDesc1: 'Systems and Platform Engineer with strong experience designing, deploying, and operating cloud-native infrastructure for data-intensive and event-driven systems. Recently focused on enabling AI and ML workloads through self-hosted inference platforms, GPU acceleration, observability, and performance optimization.',
+      profTitle: 'Systems & DevOps Engineer',
+      profDesc1: 'Systems and DevOps Engineer with strong experience designing, deploying, and operating cloud-native infrastructure for data-intensive and event-driven systems. Recently focused on enabling AI and ML workloads through self-hosted inference platforms, GPU acceleration, observability, and performance optimization.',
       profDesc2: "I'm passionate about self-hosted solutions and building efficient infrastructure at home – practicing what I preach. When I'm not working on enterprise systems, I'm experimenting with local LLMs and optimizing my home lab.",
       cloudNative: 'Cloud-Native & Event-Driven',
       cloudNativeDesc: 'Designing, deploying, and operating scalable infrastructure for data-intensive systems.',
@@ -164,7 +163,7 @@ const en = {
       viewMore: 'View More Projects on GitHub',
       stargazerDesc: 'Astronomical dashboard featuring a live night-vision planetarium map, ISS tracking, and an AI-powered seeing forecast.',
       aiStackTitle: 'Private AI Stack',
-      aiStackDesc: 'To review system architectures, Proxmox VE & LXC deployments (ZFS, PCIe GPU passthrough), Terraform modules, edge AI vision pipelines (Python, Docker, REST/MQTT), and machine learning configurations (vLLM, SGLang, OPA), please visit: github.com/nicolasnkGH',
+      aiStackDesc: 'To review system architectures, Proxmox VE & LXC deployments (ZFS storage pools, PCIe GPU passthrough), Terraform modules, and machine learning platform configurations (vLLM, LiteLLM, Redis, and Open Policy Agent), please visit: github.com/nicolasnkGH',
       proxmoxTitle: 'Proxmox Automation',
       proxmoxDesc: 'Automated deployment and maintenance scripts for Proxmox VE environments with cluster provisioning.',
       labNetTitle: 'Lab Networking',
@@ -215,7 +214,7 @@ const en = {
       contact: 'Show contact information', clear: 'Clear terminal screen',
       gui: 'Open the graphical portfolio interface', sudo: 'Execute command with root privileges'
     },
-    about: "Systems and AI Platform Engineer with strong experience in cloud-native infrastructure, DevOps automation, and enterprise systems. Graduated WGU M.S. in Software Engineering & DevOps.",
+    about: "Systems and DevOps Engineer with strong experience in cloud-native infrastructure, DevOps automation, and enterprise systems. Graduated WGU M.S. in Software Engineering & DevOps.",
     skills: 'Technical Skills:',
     skillsLists: {
       cloud: 'Cloud & Infrastructure', containers: 'Containers & Orchestration',

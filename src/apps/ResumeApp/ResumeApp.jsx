@@ -31,24 +31,39 @@ const ResumeApp = () => {
   return (
     <div style={{ height: '100%', overflow: 'auto', background: '#fff', color: '#1a1a1a', fontFamily: "'Segoe UI', Arial, sans-serif" }}>
       {/* Print/Download Bar */}
-      <div style={{ position: 'sticky', top: 0, zIndex: 10, background: '#f0f0f0', padding: '8px 24px', display: 'flex', justifyContent: 'flex-end', gap: '10px', borderBottom: '1px solid #ddd' }}>
+      <div style={{ position: 'sticky', top: 0, zIndex: 10, background: '#f0f0f0', padding: '8px 24px', display: 'flex', justifyContent: 'flex-end', alignItems: 'center', gap: '8px', borderBottom: '1px solid #ddd', flexWrap: 'wrap' }}>
+        <span style={{ fontSize: '0.8rem', color: '#555', fontWeight: 'bold', marginRight: 'auto' }}>Download Word Resume:</span>
         <a
           href="/Nicolas_Teixeira_Systems_DevOps_Engineer.docx"
           download
-          style={{ padding: '6px 14px', background: '#2ea44f', color: '#fff', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 600, fontSize: '0.85rem', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
+          style={{ padding: '6px 12px', background: '#2ea44f', color: '#fff', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 600, fontSize: '0.8rem', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
         >
-          📥 Word (EN)
+          📥 DevOps (EN)
         </a>
         <a
           href="/Nicolas_Teixeira_Systems_DevOps_Engineer_PT.docx"
           download
-          style={{ padding: '6px 14px', background: '#2ea44f', color: '#fff', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 600, fontSize: '0.85rem', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
+          style={{ padding: '6px 12px', background: '#2ea44f', color: '#fff', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 600, fontSize: '0.8rem', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
         >
-          📥 Word (PT)
+          📥 DevOps (PT)
+        </a>
+        <a
+          href="/Nicolas_Teixeira_Systems_AI_Platform_Engineer.docx"
+          download
+          style={{ padding: '6px 12px', background: '#8a2be2', color: '#fff', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 600, fontSize: '0.8rem', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
+        >
+          📥 AI/ML (EN)
+        </a>
+        <a
+          href="/Nicolas_Teixeira_Systems_AI_Platform_Engineer_PT.docx"
+          download
+          style={{ padding: '6px 12px', background: '#8a2be2', color: '#fff', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 600, fontSize: '0.8rem', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
+        >
+          📥 AI/ML (PT)
         </a>
         <button
           onClick={handlePrint}
-          style={{ padding: '6px 18px', background: '#2f81f7', color: '#fff', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 600, fontSize: '0.85rem' }}
+          style={{ padding: '6px 14px', background: '#2f81f7', color: '#fff', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 600, fontSize: '0.8rem' }}
         >
           {t('resume.print')}
         </button>

@@ -23,7 +23,7 @@ const pt = {
       'guest@nick-t.net:~$ startx'
     ],
     bootComplete: '[  OK  ] Carregando ambiente de desktop...',
-    role: 'Engenheiro de Sistemas & Plataformas de IA',
+    role: 'Engenheiro de Sistemas & DevOps',
     howToNavigate: '🖥️ Como Navegar Neste Portfólio',
     navDock: 'Navegação',
     navDockDesc: 'Abra os apps usando os ícones do desktop, menu Atividades ou a barra lateral responsiva',
@@ -41,7 +41,7 @@ const pt = {
   },
   topbar: { activities: 'Atividades' },
   desktop: {
-    footerRole: 'Engenheiro de Sistemas & Plataformas de IA — Nuvem · DevOps · ML Platform',
+    footerRole: 'Engenheiro de Sistemas & DevOps — Nuvem · DevOps · Infraestrutura de Plataforma de ML',
     about: 'Sobre', experience: 'Experiência', skills: 'Habilidades', terminal: 'Terminal', contact: 'Contato',
     copyright: '© 2026 Nicolas Teixeira — nick-t.net',
     tooltipLink: 'Clique para abrir · Arraste para mover', tooltipApp: 'Clique para iniciar · Arraste para mover'
@@ -61,14 +61,14 @@ const pt = {
   resume: {
     print: '🖨️ Imprimir / Salvar como PDF',
     profSummaryTitle: 'Resumo Profissional',
-    profSummary: 'Engenheiro de Sistemas e Plataforma com mais de 5 anos de experiência na arquitetura de infraestrutura em nuvem corporativa, fluxos de integração de dados de alta capacidade e plataformas de IA/ML aceleradas por GPU. Experiente em orquestração de fluxos de trabalho conteinerizados (Docker/Kubernetes), pipelines de dados automatizados e viabilização de IA para ambientes operacionais em tempo real. Histórico comprovado liderando programas de infraestrutura multimilionários (mais de US$ 30 milhões) na AWS/Azure, otimizando fluxos de dados transacionais e analíticos, e implantando pipelines de inferência de LLM/Visão em produção.',
+    profSummary: 'Engenheiro de Sistemas e DevOps com mais de 5 anos de experiência no design de infraestrutura corporativa nativa de nuvem e ambientes acelerados por GPU para aviação e serviços financeiros. Orquestra programas de infraestrutura multimilionários (mais de US$ 30 milhões) para companhias aéreas globais (Delta, United) e aeroportos. Altamente qualificado em orquestração de Kubernetes, migrações de nuvem híbrida, inferência de IA/ML de alta eficiência, segurança de confiança zero e automação de infraestrutura como código. Preparado para autonomia remota e liderança multifuncional.',
     skillsTitle: 'Habilidades Técnicas',
     skills: {
       cloud: 'Nuvem & Plataforma', cloudDesc: 'AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), VMware, Terraform, Ansible, FinOps',
       containers: 'Contêineres, OS & Virt', containersDesc: 'Kubernetes (EKS, AKS, Helm, kubectl, k9s, Lens IDE, Traefik, NGINX Ingress, MetalLB), Podman, Docker, Proxmox VE, LXC, Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough',
-      cicd: 'CI/CD & Ferramentas', cicdDesc: 'Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA)',
-      os: 'IA/ML & Dados', osDesc: 'Virtualização de GPU (NVIDIA CUDA/vGPU, Compartilhamento de GPU LXC), Inferência de Modelos (vLLM, SGLang, LiteLLM, llama.cpp, MLX), Visão Computacional (Detecção de Objetos), Python (ETL, Pandas, Validação de Dados), Apache Airflow, Armazenamento Vetorial & Relacional, Implantação de Modelos em Docker/Kubernetes',
-      net: 'Redes & Segurança', netDesc: 'Keycloak, SAML/LDAP/AD, IAM (RBAC, Privilégio Mínimo), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Túneis, mTLS), Gerenciamento de Segredos (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, segmentação de rede',
+      cicd: 'CI/CD & Ferramentas', cicdDesc: 'Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA), Terraform, Ansible',
+      os: 'Sistemas Operacionais', osDesc: 'Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough, Windows Server',
+      net: 'Redes & Segurança', netDesc: 'Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, segmentação de rede',
       mon: 'Monitoramento & Observabilidade', monDesc: 'Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch',
       db: 'Linguagens, Bancos de Dados & APIs', dbDesc: 'Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, Design & Integração de APIs',
       prog: 'Programação', progDesc: 'Python, Java, JavaScript, React, HTML/CSS, Bash, PowerShell, SQL',
@@ -81,14 +81,13 @@ const pt = {
         bullets: [
           'Dirigiu a execução técnica de um programa de infraestrutura de mais de US$ 30 milhões da United Airlines, projetando soluções resilientes em tempo real para operações de voo e otimização de turnaround em hubs internacionais.',
           'Liderou migrações de sistemas locais para a AWS usando Terraform; projetou topologias VPC personalizadas, Transit Gateway, roteamento Route 53 e conectividade híbrida (Direct Connect) aplicando princípios de privilégio mínimo/RBAC e funções IAM para garantir conformidade, alta disponibilidade e alocação de custos FinOps.',
-          'Desenvolveu uma prova de conceito (POC) de visão computacional na borda (edge) usando Python e pipelines de inferência conteinerizados para automatizar a classificação do tipo de aeronave e o monitoramento do status do pátio, transmitindo metadados de previsão para painéis operacionais via REST/MQTT.',
           'Projetou e empacotou um ambiente de teste conteinerizado baseado em Kubernetes (WSL, Podman, Ansible) para permitir implantações locais padronizadas para equipes de clientes distribuídas, reduzindo o desvio de configuração.',
           'Projetou a camada de identidade do Keycloak com protocolos SAML/LDAP e integração SSSD/Kerberos para conectar instâncias do Active Directory, garantindo single sign-on (SSO) corporativo.',
           'Entregou treinamento técnico avançado e passagens de sistema para operadores de aeroportos e equipes de controle de tráfego aéreo para sistemas automatizados de estacionamento SmartDock.',
           'Treinou e mentoreou equipes internas de engenharia em administração de Kubernetes, pilhas de observabilidade profunda (Prometheus, Grafana, Loki) e guias de resposta a incidentes.',
           'Projetou e implantou uma solução robusta de monitoramento remoto 5G em Nice Airport usando mini-PCs e proxies reversos Tailscale, alcançando 99,9% de tempo de atividade em um piloto de 12 meses.',
           'Automatizou o provisionamento de infraestrutura virtual do Azure via GitHub Actions e PowerShell, implementando rotinas de exclusão programada e práticas de FinOps que reduziram os gastos em nuvem não produtivos em 30%.',
-          'Construiu pipelines automatizados de integração e validação em Python para feeds em tempo real do Banco de Dados Operacional do Aeroporto (AODB), garantindo estrita integridade dos dados e sincronização confiável entre as plataformas das companhias aéreas (Delta/United).'
+          'Construiu frameworks automatizados de teste de integração (Postman/Newman) para feeds em tempo real do Banco de Dados Operacional do Aeroporto (AODB), validando integrações críticas para Delta e United.'
         ]
       },
       {
@@ -138,7 +137,7 @@ const pt = {
     projectsDesc: 'Uma seleção de projetos que demonstram experiência em automação de infraestrutura, implantação em nuvem e engenharia de sistemas',
     about: {
       profMode: 'Profissional', persMode: 'Pessoal',
-      profTitle: 'Engenheiro de Sistemas & Plataformas de IA',
+      profTitle: 'Engenheiro de Sistemas & DevOps',
       profDesc1: 'Engenheiro de Sistemas e DevOps com forte experiência no design, implantação e operação de infraestrutura nativa de nuvem para sistemas intensivos de dados e orientados a eventos. Recentemente focado em habilitar cargas de trabalho de IA e ML por meio de plataformas de inferência auto-hospedadas, aceleração de GPU, observabilidade e otimização de desempenho.',
       profDesc2: 'Sou apaixonado por soluções auto-hospedadas e por construir uma infraestrutura eficiente em casa – praticando o que prego. Quando não estou trabalhando em sistemas corporativos, estou experimentando LLMs locais e otimizando meu laboratório doméstico.',
       cloudNative: 'Nativo de Nuvem & Orientado a Eventos',
@@ -164,7 +163,7 @@ const pt = {
       viewMore: 'Ver mais projetos no GitHub',
       stargazerDesc: 'Dashboard astronômico com mapa planetário de visão noturna ao vivo, rastreamento de ISS e previsão meteorológica por IA.',
       aiStackTitle: 'Infr. de IA Privada',
-      aiStackDesc: 'Para revisar arquiteturas de sistema, implantações de Proxmox VE & LXC (ZFS, passthrough de GPU PCIe), módulos do Terraform, pipelines de visão computacional (Python, Docker, REST/MQTT) e configurações de aprendizado de máquina (vLLM, SGLang, OPA), visite: github.com/nicolasnkGH',
+      aiStackDesc: 'Para revisar arquiteturas de sistema, implantações de Proxmox VE & LXC (pools de armazenamento ZFS, passthrough de GPU PCIe), módulos do Terraform e configurações de plataforma de aprendizado de máquina (vLLM, LiteLLM, Redis e Open Policy Agent), visite: github.com/nicolasnkGH',
       proxmoxTitle: 'Automação Proxmox',
       proxmoxDesc: 'Scripts de implantação e manutenção automatizados para ambientes Proxmox VE com provisionamento de cluster.',
       labNetTitle: 'Rede do Laboratório',
@@ -215,7 +214,7 @@ const pt = {
       contact: 'Mostrar informações de contato', clear: 'Limpar a tela do terminal',
       gui: 'Abrir a interface gráfica do portfólio', sudo: 'Executar comando com privilégios de root'
     },
-    about: 'Engenheiro de Sistemas e Plataformas de IA com forte experiência em infraestrutura nativa de nuvem, automação DevOps e sistemas corporativos. Formado em Mestrado (M.S.) em Engenharia de Software & DevOps na WGU.',
+    about: 'Engenheiro de Sistemas e DevOps com forte experiência em infraestrutura nativa de nuvem, automação DevOps e sistemas corporativos. Formado em Mestrado (M.S.) em Engenharia de Software & DevOps na WGU.',
     skills: 'Habilidades Técnicas:',
     skillsLists: {
       cloud: 'Nuvem & Infraestrutura', containers: 'Contêineres & Orquestração',

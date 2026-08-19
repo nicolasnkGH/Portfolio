@@ -190,7 +190,7 @@ const DiagnosticsApp = () => {
           icon={Brain}
           status="running" 
           log={t('diagnostics.serviceLogs.ml')}
-          skills={['NVIDIA CUDA/vGPU', 'LXC GPU Sharing', 'vLLM', 'SGLang', 'LiteLLM', 'llama.cpp', 'MLX', 'Google Gemini API', 'Computer Vision', 'Apache Airflow', 'Model Inference', 'Custom LLM Agents']}
+          skills={['NVIDIA CUDA/vGPU', 'LXC GPU Sharing', 'vLLM', 'sglang', 'LM Studio', 'LiteLLM', 'llama.cpp', 'MLX', 'Google Gemini API', 'Custom LLM Agents']}
           color="#eb4470"
         />
 
