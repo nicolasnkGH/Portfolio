@@ -1,8 +1,9 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Send, Maximize2, X, Sparkles, MessageSquare } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
+import { useAiChat } from '../../contexts/AiChatContext';
 import { useWindowManager } from '../WindowManager/WindowManagerContext';
-import AiChatApp, { localFallbackReply } from '../../apps/AiChatApp/AiChatApp';
+import AiChatApp from '../../apps/AiChatApp/AiChatApp';
 
 /* Custom cyber-penguin mascot SVG (dark Linux/DevOps theme) */
 export const PenguinMascot = ({ size = 54 }) => (
@@ -56,14 +57,13 @@ const QUICK_PROMPTS = {
 
 const FloatingAiBot = () => {
   const { language, t } = useLanguage();
+  const { messages, loading, sendMessage } = useAiChat();
   const { openWindow } = useWindowManager();
   const lang = language === 'pt' ? 'pt' : 'en';
 
   const [isOpen, setIsOpen] = useState(false);
   const [bubbleDismissed, setBubbleDismissed] = useState(false);
-  const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
-  const [loading, setLoading] = useState(false);
   const [pos, setPos] = useState(() => {
     const isMob = typeof window !== 'undefined' && window.innerWidth <= 768;
     return {
@@ -113,29 +113,11 @@ const FloatingAiBot = () => {
     }
   }, [messages, loading, isOpen]);
 
-  const sendMessage = async (text) => {
+  const handleSend = (text) => {
     const trimmed = (text ?? input).trim();
     if (!trimmed || loading) return;
-
-    const next = [...messages, { role: 'user', content: trimmed }];
-    setMessages(next);
-    setInput('');
-    setLoading(true);
-
-    try {
-      const res = await fetch('/api/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: next }),
-      });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = await res.json();
-      setMessages((prev) => [...prev, { role: 'assistant', content: data.reply || t('aiChat.error') }]);
-    } catch {
-      setMessages((prev) => [...prev, { role: 'assistant', content: localFallbackReply(trimmed, lang) }]);
-    } finally {
-      setLoading(false);
-    }
+    if (text == null) setInput('');
+    sendMessage(trimmed);
   };
 
   const handlePopOut = () => {
@@ -265,7 +247,7 @@ const FloatingAiBot = () => {
             {QUICK_PROMPTS[lang].map((q, idx) => (
               <button
                 key={idx}
-                onClick={() => sendMessage(q)}
+                onClick={() => handleSend(q)}
                 disabled={loading}
                 style={{
                   textAlign: 'left',
@@ -288,7 +270,7 @@ const FloatingAiBot = () => {
 
           {/* Input */}
           <form
-            onSubmit={(e) => { e.preventDefault(); sendMessage(); }}
+            onSubmit={(e) => { e.preventDefault(); handleSend(); }}
             style={{ display: 'flex', gap: '6px', padding: '10px', borderTop: '1px solid #30363d', backgroundColor: '#161b22' }}
           >
             <input

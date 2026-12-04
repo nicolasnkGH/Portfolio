@@ -2,6 +2,7 @@ import React, { useState, useCallback } from 'react';
 import { WindowManagerProvider, useWindowManager } from './components/WindowManager/WindowManagerContext';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { WallpaperProvider } from './contexts/WallpaperContext';
+import { AiChatProvider } from './contexts/AiChatContext';
 import Desktop from './components/Desktop/Desktop';
 import TopBar from './components/Taskbar/TopBar';
 import SideDock from './components/Taskbar/SideDock';
@@ -51,7 +52,9 @@ function App() {
     <LanguageProvider>
       <WallpaperProvider>
         <WindowManagerProvider>
-          <AppInner />
+          <AiChatProvider>
+            <AppInner />
+          </AiChatProvider>
         </WindowManagerProvider>
       </WallpaperProvider>
     </LanguageProvider>

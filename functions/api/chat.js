@@ -113,18 +113,23 @@ export async function onRequestPost(context) {
   const systemPrompt = `${BASE_SYSTEM_PROMPT}\n\n<retrieved_context>\n${contextBlock}\n</retrieved_context>`;
 
   // 1. Cloudflare Workers AI binding (Free Tier — primary)
+  let aiError = null;
   if (env?.AI) {
-    try {
-      const result = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
-        messages: [{ role: 'system', content: systemPrompt }, ...messages],
-        max_tokens: 400,
-        temperature: 0.3,
-      });
-      const reply = result?.response?.trim();
-      if (reply) return jsonResponse({ reply, provider: 'workers-ai' });
-    } catch {
-      // fall through
+    for (const modelId of ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/meta/llama-3.1-8b-instruct-fast', '@cf/meta/llama-3.1-8b-instruct']) {
+      try {
+        const result = await env.AI.run(modelId, {
+          messages: [{ role: 'system', content: systemPrompt }, ...messages],
+          max_tokens: 400,
+          temperature: 0.3,
+        });
+        const reply = result?.response?.trim();
+        if (reply) return jsonResponse({ reply, provider: 'workers-ai', model: modelId });
+      } catch (err) {
+        aiError = err?.message || String(err);
+      }
     }
+  } else {
+    aiError = 'AI binding not present on env';
   }
 
   // 2. Optional Google Gemini fallback (if GEMINI_API_KEY is configured)
@@ -187,5 +192,5 @@ export async function onRequestPost(context) {
     .slice(0, 2)
     .map((c) => c.content)
     .join('\n\n');
-  return jsonResponse({ reply: fallbackText, provider: 'rag-fallback' });
+  return jsonResponse({ reply: fallbackText, provider: 'rag-fallback', aiError });
 }
