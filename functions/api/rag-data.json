@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:33:47.404Z",
+  "generatedAt": "2026-12-04T18:38:49.923Z",
   "chunks": [
     {
       "id": "profile-summary",
@@ -14,69 +14,203 @@
         "linkedin",
         "github",
         "hire",
-        "languages"
+        "languages",
+        "resume"
       ],
-      "content": "Nicolas Teixeira is a Systems & DevOps Engineer (5+ years experience) based in Columbus, Ohio, fluent in English and Portuguese. He holds a Master of Science (M.S.) in Software Engineering & DevOps from WGU (Graduated 2026). Contact: careers@nick-t.net | GitHub: https://github.com/nicolasnkGH | LinkedIn: https://www.linkedin.com/in/nicolasdealmeidateixeira/ | Portfolio: https://nick-t.net."
+      "content": "Systems & DevOps Engineer with 5+ years designing enterprise-grade, cloud-native infrastructure and GPU-accelerated environments for aviation and financial services. Orchestrates multi-million dollar infrastructure programs ($30M+) supporting global airlines (Delta, United) and airports. Highly skilled in Kubernetes orchestration, hybrid cloud migrations, high-efficiency AI/ML inference serving, zero-trust security, and infrastructure-as-code automation. Built for remote autonomy and cross-functional leadership. Based in Columbus, Ohio (originally from Rio de Janeiro, Brazil), fluent in English and Portuguese. Contact: careers@nick-t.net | GitHub: https://github.com/nicolasnkGH | LinkedIn: https://www.linkedin.com/in/nicolasdealmeidateixeira/ | Portfolio: https://nick-t.net."
     },
     {
-      "id": "experience-adb-safegate",
-      "title": "Experience: ADB Safegate (System Engineer)",
+      "id": "career-timeline",
+      "title": "Complete Work History & Career Timeline",
       "tags": [
+        "resume",
+        "jobs",
+        "work",
+        "career",
+        "history",
+        "first",
+        "previous",
+        "places",
+        "worked",
+        "companies",
+        "experience",
+        "timeline"
+      ],
+      "content": "Nicolas Teixeira's full career timeline (most recent to earliest tech role): 1. System Engineer at ADB Safegate (Columbus, OH, April 2023 – Present); 2. Product Support Specialist & Senior Tech Support Representative at LPL Financial (San Diego, CA, August 2021 – April 2023); 3. Technical Support Specialist II (Contract) at Express Hospitality (San Diego, CA, October 2020 – July 2021); 4. Technical Support Specialist at The Wood Group SD (San Diego, CA, May 2020 – October 2020); 5. Technical Support Specialist at Express Hospitality (San Diego, CA, July 2018 – March 2020). Before launching his US tech career, he also served 3 years in the Brazilian Marine Corps and worked in the oil and gas industry as a Quality Inspector in Brazil."
+    },
+    {
+      "id": "job-0-adb-safegate",
+      "title": "Work Experience: System Engineer at ADB Safegate",
+      "tags": [
+        "job",
+        "work",
+        "experience",
+        "resume",
+        "company",
         "adb",
         "safegate",
-        "experience",
-        "work",
-        "job",
-        "aviation",
-        "delta",
-        "united",
-        "airports",
         "system",
         "engineer"
       ],
-      "content": "System Engineer at ADB Safegate (Columbus, OH, April 2023 – Present): Designs, deploys, and operates enterprise cloud-native infrastructure and mission-critical aviation systems supporting $30M+ infrastructure programs for global airlines (Delta, United) and major airports. Day-to-day work spans Linux (RHEL, Ubuntu), Kubernetes, Docker, Terraform, Ansible, CI/CD pipelines, Keycloak/SAML/LDAP/IAM, TLS, and full-stack observability."
+      "content": "System Engineer at ADB Safegate (Columbus, OH, April 2023 – Present): Directed technical execution of a $30M+ infrastructure program for United Airlines, architecting resilient real-time solutions supporting flight operations and turnaround optimization across major international hubs. Led migrations from on-premises systems to AWS using Terraform; architected custom VPC topologies, Transit Gateway, Route 53 routing, and hybrid connectivity (Direct Connect) applying Least Privilege/RBAC access principles and IAM roles to ensure compliance, high availability, and FinOps cost allocation. Architected and packaged a containerized Kubernetes-based testing environment (WSL, Podman, Ansible) to enable standardized local deployments for distributed customer teams, reducing configuration drift. Designed Keycloak identity layer with SAML/LDAP protocols and SSSD/Kerberos integration to connect Active Directory instances, securing enterprise single sign-on (SSO). Delivered advanced technical training and system handovers to airport operators and air traffic control staff for SmartDock automated parking systems. Mentored and trained internal engineering teams on Kubernetes administration, deep observability stacks (Prometheus, Grafana, Loki), and structured incident response playbooks. Architected and deployed a ruggedized, edge-computing 5G remote monitoring solution at Nice Airport, utilizing mini-PCs and Tailscale reverse proxies to achieve 99.9% uptime over a 12-month pilot. Automated Azure virtual infrastructure provisioning via GitHub Actions and PowerShell, implementing schedule-based teardowns and FinOps practices that reduced non-production cloud spend by 30%. Built automated integration testing frameworks (using Postman/Newman) for real-time Airport Operational Database (AODB) feeds, validating mission-critical integrations (FAT/SAT) for Delta and United."
     },
     {
-      "id": "skills-cloud-devops",
-      "title": "Cloud, Kubernetes & DevOps Stack",
+      "id": "job-1-lpl-financial",
+      "title": "Work Experience: Product Support Specialist & Senior Tech Support Representative at LPL Financial",
       "tags": [
+        "job",
+        "work",
+        "experience",
+        "resume",
+        "company",
+        "lpl",
+        "financial",
+        "product",
+        "support",
+        "specialist",
+        "&",
+        "senior",
+        "tech",
+        "support",
+        "representative"
+      ],
+      "content": "Product Support Specialist & Senior Tech Support Representative at LPL Financial (San Diego, CA, August 2021 – April 2023): Supported high-availability financial trading platforms under strict SLA and regulatory compliance requirements. Partnered with engineering teams to resolve complex production incidents; implemented preventive measures and root-cause workflows reducing recurring issues by 25%."
+    },
+    {
+      "id": "job-2-express-hospitality",
+      "title": "Work Experience: Technical Support Specialist II (Contract) at Express Hospitality",
+      "tags": [
+        "job",
+        "work",
+        "experience",
+        "resume",
+        "company",
+        "express",
+        "hospitality",
+        "technical",
+        "support",
+        "specialist",
+        "ii",
+        "(contract)"
+      ],
+      "content": "Technical Support Specialist II (Contract) at Express Hospitality (San Diego, CA, October 2020 – July 2021): Provisioned and maintained enterprise IT hardware/software; streamlined onboarding workflows to reduce setup times by 30%."
+    },
+    {
+      "id": "job-3-the-wood-group-sd",
+      "title": "Work Experience: Technical Support Specialist at The Wood Group SD",
+      "tags": [
+        "job",
+        "work",
+        "experience",
+        "resume",
+        "company",
+        "the",
+        "wood",
+        "group",
+        "sd",
+        "technical",
+        "support",
+        "specialist"
+      ],
+      "content": "Technical Support Specialist at The Wood Group SD (San Diego, CA, May 2020 – October 2020): Led comprehensive IT infrastructure overhauls during operational shutdowns, installing surveillance networks and remote printer environments."
+    },
+    {
+      "id": "job-4-express-hospitality",
+      "title": "Work Experience: Technical Support Specialist at Express Hospitality",
+      "tags": [
+        "job",
+        "work",
+        "experience",
+        "resume",
+        "company",
+        "express",
+        "hospitality",
+        "technical",
+        "support",
+        "specialist"
+      ],
+      "content": "Technical Support Specialist at Express Hospitality (San Diego, CA, July 2018 – March 2020): Configured workstations and managed LAN/WAN network health to support remote and on-site productivity for 200+ users."
+    },
+    {
+      "id": "education",
+      "title": "Education & Certifications",
+      "tags": [
+        "education",
+        "degree",
+        "masters",
+        "bachelors",
+        "wgu",
+        "uopeople",
+        "harvard",
+        "cs50",
+        "school",
+        "graduated",
+        "resume"
+      ],
+      "content": "Education: Master of Science in Software Engineering & DevOps — Western Governors University (Graduated June 2026); Bachelor of Science in Computer Science — University of the People (Graduated August 2024); CS50: Introduction to Computer Science — Harvard University (Online) (2022)."
+    },
+    {
+      "id": "skills-full",
+      "title": "Technical Skills & Stack",
+      "tags": [
+        "skills",
+        "stack",
+        "tech",
         "aws",
         "azure",
         "gcp",
-        "cloud",
         "kubernetes",
-        "eks",
-        "aks",
         "k8s",
         "terraform",
         "ansible",
         "docker",
         "cicd",
-        "devops",
-        "helm",
-        "argocd"
-      ],
-      "content": "Cloud & Platform: AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), GCP, VMware, Proxmox VE, Terraform, Ansible, FinOps. Containers & Orchestration: Kubernetes (EKS, AKS, Helm, kubectl, k9s, Traefik, NGINX Ingress, MetalLB), Docker, Podman, LXC, ZFS, PCIe GPU Passthrough. CI/CD & Security: GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, OPA, Keycloak, HashiCorp Vault, Cloudflare Zero-Trust."
-    },
-    {
-      "id": "skills-observability-languages",
-      "title": "Observability, Programming & Databases",
-      "tags": [
         "prometheus",
         "grafana",
-        "loki",
-        "zabbix",
-        "monitoring",
         "python",
         "java",
-        "javascript",
         "react",
-        "bash",
         "sql",
         "postgres",
-        "redis"
+        "redis",
+        "strength",
+        "strengths"
       ],
-      "content": "Observability: Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch, cAdvisor. Languages & Frameworks: Python, Java, JavaScript, React, HTML/CSS, Bash, PowerShell, SQL. Databases & Messaging: PostgreSQL, MySQL, Amazon Aurora, Redis, MQTT, REST API design and integration."
+      "content": "Cloud & Platform: AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), VMware, Terraform, Ansible, FinOps. Containers, OS & Virt: Kubernetes (EKS, AKS, Helm, kubectl, k9s, Lens IDE, Traefik, NGINX Ingress, MetalLB), Podman, Docker, Proxmox VE, LXC, Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough. CI/CD & Tools: Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA), Terraform, Ansible. Security & Net: Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, network segmentation. Observability & Monitoring: Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch. Languages, DBs & APIs: Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, API Design & Integration."
+    },
+    {
+      "id": "personal-background",
+      "title": "Personal Background & Story (Brazil to US Tech)",
+      "tags": [
+        "personal",
+        "background",
+        "story",
+        "brazil",
+        "rio",
+        "marine",
+        "military",
+        "oil",
+        "gas",
+        "soccer",
+        "futebol",
+        "hobbies",
+        "first"
+      ],
+      "content": "I am originally from the most beautiful city in the world: Rio de Janeiro, Brazil - land of churrasco, samba, and the greatest futebol nation on earth. My path to tech has been anything but traditional. I played competitive soccer until I was 21, but when my body started feeling like it was 80, I knew it was time to pivot. Naturally, I joined the Brazilian Marine Corps for three years. Even then, I couldn't hide my inner nerd - my squad nicknamed me \"Bill Gates\". After the military, I jumped into the oil and gas industry as a Quality Inspector. Still not satisfied, I moved to the USA to pursue my actual dream: mastering the English language and launching my career in tech. Hobbies: Futebol (Flamengo), Gym, Home Labbing, Churrasco, Astronomy."
+    },
+    {
+      "id": "featured-projects",
+      "title": "Featured Engineering Projects",
+      "tags": [
+        "projects",
+        "stargazer",
+        "kubernetes",
+        "homelab",
+        "portfolio",
+        "proxmox",
+        "networking"
+      ],
+      "content": "Key Projects: StarGazer: Full-stack stargazing alert system using GPS, weather APIs, and PWA architecture for real-time sky condition notifications | Kubernetes Home Lab: Self-hosted K8s cluster on Proxmox VE running GitOps workflows, monitoring stacks (Grafana/Prometheus), and containerized services | Infrastructure Portfolio: Ubuntu-themed interactive portfolio built with React, featuring terminal emulation and Linux desktop experience. Additional highlights: Proxmox Automation — Automated deployment and maintenance scripts for Proxmox VE environments with cluster provisioning. Lab Networking — Custom routing, VLAN segregation, pfSense firewall policies, and monitoring infrastructure."
     },
     {
       "id": "ai-homelab-platform",

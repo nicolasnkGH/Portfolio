@@ -41,7 +41,7 @@ function isAllowedOrigin(request) {
   }
 }
 
-function retrieveChunks(query, topK = 4) {
+function retrieveChunks(query, topK = 6) {
   const chunks = Array.isArray(ragData?.chunks) ? ragData.chunks : [];
   const terms = query
     .toLowerCase()
@@ -57,7 +57,8 @@ function retrieveChunks(query, topK = 4) {
       if (tags.has(term)) score += 4;
       if (haystack.includes(term)) score += 2;
     }
-    if (chunk.id === 'profile-summary') score += 0.5;
+    if (chunk.id === 'profile-summary') score += 0.6;
+    if (chunk.id === 'career-timeline') score += 0.5;
     return { chunk, score };
   });
 
@@ -105,7 +106,7 @@ export async function onRequestPost(context) {
   }
 
   const lastUserMsg = [...messages].reverse().find((m) => m.role === 'user')?.content || '';
-  const matchedChunks = retrieveChunks(lastUserMsg, 4);
+  const matchedChunks = retrieveChunks(lastUserMsg, 6);
   const contextBlock = matchedChunks
     .map((c) => `[${c.title}]\n${c.content}`)
     .join('\n\n');
