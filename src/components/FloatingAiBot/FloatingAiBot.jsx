@@ -156,6 +156,11 @@ const FloatingAiBot = () => {
         <div style={{
           width: `${cardWidth}px`,
           height: `${cardHeight}px`,
+          minWidth: isMobile ? undefined : '300px',
+          minHeight: isMobile ? undefined : '340px',
+          maxWidth: isMobile ? 'calc(100vw - 24px)' : 'calc(100vw - 88px)',
+          maxHeight: isMobile ? 'calc(100vh - 110px)' : 'calc(100vh - 88px)',
+          resize: isMobile ? 'none' : 'both',
           backgroundColor: '#161b22',
           border: '1px solid #30363d',
           borderRadius: '14px',
@@ -207,7 +212,7 @@ const FloatingAiBot = () => {
           </div>
 
           {/* Messages / Greeting */}
-          <div ref={listRef} style={{ flex: 1, minHeight: 0, overflowY: 'auto', padding: '12px', display: 'flex', flexDirection: 'column', gap: '10px', backgroundColor: '#0d1117' }}>
+          <div ref={listRef} style={{ flex: 1, minHeight: 0, overflowY: 'auto', overflowX: 'hidden', padding: '12px', display: 'flex', flexDirection: 'column', gap: '10px', backgroundColor: '#0d1117' }}>
             <div style={{
               backgroundColor: '#161b22',
               border: '1px solid #30363d',
@@ -216,6 +221,7 @@ const FloatingAiBot = () => {
               fontSize: '0.83rem',
               lineHeight: 1.45,
               color: '#c9d1d9',
+              overflowWrap: 'anywhere',
             }}>
               {t('aiChat.greeting')}
             </div>
@@ -229,6 +235,7 @@ const FloatingAiBot = () => {
                 fontSize: '0.82rem',
                 lineHeight: 1.45,
                 whiteSpace: 'pre-wrap',
+                overflowWrap: 'anywhere',
                 backgroundColor: m.role === 'user' ? '#1f6feb' : '#161b22',
                 color: m.role === 'user' ? '#fff' : '#c9d1d9',
                 border: m.role === 'user' ? 'none' : '1px solid #30363d',
