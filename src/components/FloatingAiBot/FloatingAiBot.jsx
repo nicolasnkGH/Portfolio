@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Send, Maximize2, X, Sparkles, MessageSquare } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { useAiChat } from '../../contexts/AiChatContext';
+import { renderMessageWithLinks } from '../../utils/linkify';
 import { useWindowManager } from '../WindowManager/WindowManagerContext';
 import AiChatApp from '../../apps/AiChatApp/AiChatApp';
 
@@ -240,7 +241,7 @@ const FloatingAiBot = () => {
                 color: m.role === 'user' ? '#fff' : '#c9d1d9',
                 border: m.role === 'user' ? 'none' : '1px solid #30363d',
               }}>
-                {m.content}
+                {renderMessageWithLinks(m.content, m.role === 'user')}
               </div>
             ))}
 
