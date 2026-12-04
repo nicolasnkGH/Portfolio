@@ -1,0 +1,289 @@
+{
+  "generatedAt": "2026-12-04T18:17:25.328Z",
+  "chunks": [
+    {
+      "id": "profile-summary",
+      "title": "Profile & Contact Summary",
+      "tags": [
+        "nicolas",
+        "teixeira",
+        "summary",
+        "contact",
+        "email",
+        "location",
+        "linkedin",
+        "github",
+        "hire",
+        "languages"
+      ],
+      "content": "Nicolas Teixeira is a Systems & DevOps Engineer (5+ years experience) based in Columbus, Ohio, fluent in English and Portuguese. He holds a Master of Science (M.S.) in Software Engineering & DevOps from WGU (Graduated 2026). Contact: careers@nick-t.net | GitHub: https://github.com/nicolasnkGH | LinkedIn: https://www.linkedin.com/in/nicolasdealmeidateixeira/ | Portfolio: https://nick-t.net."
+    },
+    {
+      "id": "experience-adb-safegate",
+      "title": "Experience: ADB Safegate (System Engineer)",
+      "tags": [
+        "adb",
+        "safegate",
+        "experience",
+        "work",
+        "job",
+        "aviation",
+        "delta",
+        "united",
+        "airports",
+        "system",
+        "engineer"
+      ],
+      "content": "System Engineer at ADB Safegate (Columbus, OH, April 2023 – Present): Designs, deploys, and operates enterprise cloud-native infrastructure and mission-critical aviation systems supporting $30M+ infrastructure programs for global airlines (Delta, United) and major airports. Day-to-day work spans Linux (RHEL, Ubuntu), Kubernetes, Docker, Terraform, Ansible, CI/CD pipelines, Keycloak/SAML/LDAP/IAM, TLS, and full-stack observability."
+    },
+    {
+      "id": "skills-cloud-devops",
+      "title": "Cloud, Kubernetes & DevOps Stack",
+      "tags": [
+        "aws",
+        "azure",
+        "gcp",
+        "cloud",
+        "kubernetes",
+        "eks",
+        "aks",
+        "k8s",
+        "terraform",
+        "ansible",
+        "docker",
+        "cicd",
+        "devops",
+        "helm",
+        "argocd"
+      ],
+      "content": "Cloud & Platform: AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), GCP, VMware, Proxmox VE, Terraform, Ansible, FinOps. Containers & Orchestration: Kubernetes (EKS, AKS, Helm, kubectl, k9s, Traefik, NGINX Ingress, MetalLB), Docker, Podman, LXC, ZFS, PCIe GPU Passthrough. CI/CD & Security: GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, OPA, Keycloak, HashiCorp Vault, Cloudflare Zero-Trust."
+    },
+    {
+      "id": "skills-observability-languages",
+      "title": "Observability, Programming & Databases",
+      "tags": [
+        "prometheus",
+        "grafana",
+        "loki",
+        "zabbix",
+        "monitoring",
+        "python",
+        "java",
+        "javascript",
+        "react",
+        "bash",
+        "sql",
+        "postgres",
+        "redis"
+      ],
+      "content": "Observability: Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch, cAdvisor. Languages & Frameworks: Python, Java, JavaScript, React, HTML/CSS, Bash, PowerShell, SQL. Databases & Messaging: PostgreSQL, MySQL, Amazon Aurora, Redis, MQTT, REST API design and integration."
+    },
+    {
+      "id": "ai-homelab-platform",
+      "title": "AI/ML Inference & Homelab Architecture",
+      "tags": [
+        "ai",
+        "ml",
+        "gpu",
+        "homelab",
+        "proxmox",
+        "3090",
+        "qwen",
+        "llama",
+        "llamacpp",
+        "litellm",
+        "komodo",
+        "renovate",
+        "nvidia",
+        "rocm"
+      ],
+      "content": "Nicolas operates a multi-node Proxmox VE homelab with PCIe GPU passthrough (NVIDIA RTX 3090 Ti 24GB + AMD RX 7800 XT + Apple Silicon M4/M5 nodes). He runs self-hosted LLM inference with llama.cpp (serving Qwen4-35B-A3B-UD-Q4_K_XL at ~101 tok/s and 128K context using Engram/MoE RAM offloading), LiteLLM gateway, Open WebUI, n8n, Komodo GitOps container orchestration, self-hosted Renovate dependency automation, and Prometheus/Alertmanager alerting."
+    },
+    {
+      "id": "portfolio-architecture",
+      "title": "Portfolio & NicolAIs Bot Architecture",
+      "tags": [
+        "portfolio",
+        "website",
+        "react",
+        "vite",
+        "cloudflare",
+        "rag",
+        "bot",
+        "chatbot",
+        "security",
+        "owasp"
+      ],
+      "content": "This interactive Ubuntu/GNOME-inspired OS portfolio (https://nick-t.net) is built with React + Vite and deployed on Cloudflare Pages. NicolAIs Bot uses a Cloudflare Pages Function (/api/chat) with build-time RAG indexing over public portfolio & GitHub data, edge Origin/rate-limit guardrails, OWASP LLM01 context-delimiter hardening, zero tool execution, and Cloudflare Workers AI."
+    },
+    {
+      "id": "gh-stargazer",
+      "title": "Public GitHub Repo: stargazer",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "stargazer",
+        "typescript",
+        "astronomy",
+        "cloudflare-pages",
+        "cloudflare-workers",
+        "dashboard",
+        "fastapi",
+        "stargazing",
+        "vanillajs"
+      ],
+      "content": "Public GitHub repository \"stargazer\" (https://github.com/nicolasnkGH/stargazer): ✨ Personal stargazing dashboard. Track active constellations, planets, and ISS passes without the noise. Primary language: TypeScript. Stars: 2."
+    },
+    {
+      "id": "gh-monitoring-stack",
+      "title": "Public GitHub Repo: monitoring-stack",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "monitoring-stack",
+        "go template"
+      ],
+      "content": "Public GitHub repository \"monitoring-stack\" (https://github.com/nicolasnkGH/monitoring-stack): Full observability stack deployment with Prometheus, Grafana, Alertmanager - centralized monitoring and visualization for infrastructure and applications Primary language: Go Template."
+    },
+    {
+      "id": "gh-portfolio",
+      "title": "Public GitHub Repo: Portfolio",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "portfolio",
+        "javascript"
+      ],
+      "content": "Public GitHub repository \"Portfolio\" (https://github.com/nicolasnkGH/Portfolio): My Web Portfolio Primary language: JavaScript."
+    },
+    {
+      "id": "gh-ai-stack",
+      "title": "Public GitHub Repo: ai-stack",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "ai-stack",
+        "ai-infrastructure",
+        "devops",
+        "docker-compose",
+        "homelab",
+        "nvidia-gpu",
+        "ollama",
+        "open-webui",
+        "proxmox",
+        "self-hosted",
+        "zfs"
+      ],
+      "content": "Public GitHub repository \"ai-stack\" (https://github.com/nicolasnkGH/ai-stack): Self-hosted AI/ML infrastructure stack with GPU acceleration, Docker containerization, ZFS storage, and comprehensive observability - production-ready local LLM deployment"
+    },
+    {
+      "id": "gh-nicolasnkgh",
+      "title": "Public GitHub Repo: nicolasnkGH",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "nicolasnkgh"
+      ],
+      "content": "Public GitHub repository \"nicolasnkGH\" (https://github.com/nicolasnkGH/nicolasnkGH): Public engineering/infrastructure project."
+    },
+    {
+      "id": "gh-proxmox-automation",
+      "title": "Public GitHub Repo: proxmox-automation",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "proxmox-automation",
+        "hcl"
+      ],
+      "content": "Public GitHub repository \"proxmox-automation\" (https://github.com/nicolasnkGH/proxmox-automation): Production-grade Proxmox VE virtualization automation using HCL (HashiCorp Configuration Language) - cluster management, VM lifecycle automation, and infrastructure orchestration Primary language: HCL."
+    },
+    {
+      "id": "gh-media-download",
+      "title": "Public GitHub Repo: media-download",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "media-download"
+      ],
+      "content": "Public GitHub repository \"media-download\" (https://github.com/nicolasnkGH/media-download): Cross-platform media download utility with automated processing - supporting multiple sources, batch downloads, and organized library management"
+    },
+    {
+      "id": "gh-terraform-aws-cloudcampusiq",
+      "title": "Public GitHub Repo: terraform-aws-cloudcampusiq",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "terraform-aws-cloudcampusiq",
+        "hcl"
+      ],
+      "content": "Public GitHub repository \"terraform-aws-cloudcampusiq\" (https://github.com/nicolasnkGH/terraform-aws-cloudcampusiq): Public engineering/infrastructure project. Primary language: HCL."
+    },
+    {
+      "id": "gh-powershell-scripting",
+      "title": "Public GitHub Repo: powershell-Scripting",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "powershell-scripting",
+        "powershell"
+      ],
+      "content": "Public GitHub repository \"powershell-Scripting\" (https://github.com/nicolasnkGH/powershell-Scripting): Azure Infrastructure as Code automation with PowerShell and GitHub Actions - VM provisioning, resource management, and cloud deployment pipelines Primary language: PowerShell."
+    },
+    {
+      "id": "gh-nextcloud-aio-setup",
+      "title": "Public GitHub Repo: nextcloud-aio-setup",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "nextcloud-aio-setup",
+        "shell"
+      ],
+      "content": "Public GitHub repository \"nextcloud-aio-setup\" (https://github.com/nicolasnkGH/nextcloud-aio-setup): Production-grade Nextcloud All-in-One deployment with Docker - self-hosted collaboration platform, file sync, and enterprise content management Primary language: Shell."
+    },
+    {
+      "id": "gh-home-networking-setup",
+      "title": "Public GitHub Repo: home-networking-setup",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "home-networking-setup"
+      ],
+      "content": "Public GitHub repository \"home-networking-setup\" (https://github.com/nicolasnkGH/home-networking-setup): Enterprise-level home lab infrastructure with VLANs, firewall configurations, VPN setup, Docker containers, and Proxmox virtualization - simulating production network environments"
+    },
+    {
+      "id": "gh-java",
+      "title": "Public GitHub Repo: Java",
+      "tags": [
+        "github",
+        "repo",
+        "project",
+        "projects",
+        "java",
+        "java"
+      ],
+      "content": "Public GitHub repository \"Java\" (https://github.com/nicolasnkGH/Java): Java studying projects Primary language: Java."
+    }
+  ]
+}

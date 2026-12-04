@@ -11,8 +11,23 @@ import SettingsApp from '../../apps/SettingsApp/SettingsApp';
 import TrashApp from '../../apps/TrashApp/TrashApp';
 import GamesFolderApp from '../../apps/GamesFolderApp/GamesFolderApp';
 import SpotifyApp from '../../apps/SpotifyApp/SpotifyApp';
+import AiChatApp from '../../apps/AiChatApp/AiChatApp';
 
 const apps = [
+  {
+    id: 'ai-chat',
+    label: 'NicolAIs Bot',
+    component: AiChatApp,
+    icon: (
+      <svg viewBox="0 0 48 48" width="48" height="48">
+        <rect width="48" height="48" rx="10" fill="#1a2d4d"/>
+        <rect x="13" y="16" width="22" height="16" rx="4" stroke="#58a6ff" strokeWidth="2.2" fill="none"/>
+        <circle cx="19" cy="24" r="2" fill="#58a6ff"/>
+        <circle cx="29" cy="24" r="2" fill="#58a6ff"/>
+        <line x1="24" y1="10" x2="24" y2="16" stroke="#a371f7" strokeWidth="2.2" strokeLinecap="round"/>
+      </svg>
+    ),
+  },
   {
     id: 'terminal',
     label: 'Terminal',

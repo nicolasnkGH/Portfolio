@@ -184,6 +184,10 @@ const WelcomeScreen = ({ onComplete }) => {
             </h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', color: '#c9d1d9', fontSize: '0.88rem' }}>
               <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                <span style={{ backgroundColor: 'rgba(88,166,255,0.15)', color: '#58a6ff', padding: '4px 10px', borderRadius: '6px', fontFamily: 'monospace', fontWeight: 'bold', flexShrink: 0, fontSize: '0.8rem' }}>{t('welcome.navAi')}</span>
+                <span>{t('welcome.navAiDesc')}</span>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
                 <span style={{ backgroundColor: 'rgba(88,166,255,0.15)', color: '#58a6ff', padding: '4px 10px', borderRadius: '6px', fontFamily: 'monospace', fontWeight: 'bold', flexShrink: 0, fontSize: '0.8rem' }}>{t('welcome.navDock')}</span>
                 <span>{t('welcome.navDockDesc')}</span>
               </div>
