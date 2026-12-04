@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Bot, Send, Sparkles, User, RotateCcw } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { useAiChat } from '../../contexts/AiChatContext';
+import { renderMessageWithLinks } from '../../utils/linkify';
 import { PenguinMascot } from '../../components/FloatingAiBot/FloatingAiBot';
 
 const SUGGESTED_PROMPTS = {
@@ -114,7 +115,7 @@ const AiChatApp = () => {
                 color: isUser ? '#fff' : '#c9d1d9',
                 border: isUser ? 'none' : '1px solid #30363d',
               }}>
-                {m.content}
+                {renderMessageWithLinks(m.content, isUser)}
               </div>
               {isUser && (
                 <div style={{
