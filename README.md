@@ -25,6 +25,12 @@ Live Demo: [nick-t.net](https://nick-t.net)
 - **⚡ Interactive Terminal Shell**:
   - Custom terminal supporting shell commands (`help`, `neofetch`, `skills`, `projects`, `contact`, `python`, `hire`, `hack`, `clear`, etc.).
 
+- **🤖 NicolAIs Bot (Serverless RAG AI Assistant)**:
+  - Interactive floating cyber-penguin assistant and full OS window sharing synchronized chat state (`AiChatContext`).
+  - Powered by **Cloudflare Workers AI** (`@cf/meta/llama-3.3-70b-instruct-fp8-fast`) via **Cloudflare Pages Functions** (`/api/chat`).
+  - **Build-Time RAG Indexer (`scripts/build-rag.mjs`)**: Automatically indexes portfolio resume/skills data alongside public GitHub repository metadata & READMEs into `rag-data.json`.
+  - **OWASP LLM Top 10 Guardrails**: Prompt-injection context delimiters (`LLM01`), safe React linkification without `dangerouslySetInnerHTML` (`LLM05`), zero tool/command execution (`LLM06`), and edge Origin + rate/token limits (`LLM10`).
+
 - **📊 System Diagnostics App**:
   - Real-time telemetry dashboard visualizing tech stack proficiency across Cloud, DevOps, Containers, CI/CD, and Infrastructure as Code.
 
@@ -42,9 +48,11 @@ Live Demo: [nick-t.net](https://nick-t.net)
 ## 🛠️ Tech Stack
 
 - **Frontend**: React 18, Vite
+- **AI & Serverless Backend**: Cloudflare Pages Functions, Cloudflare Workers AI (`Llama 3.3 70B`), Build-Time RAG (`scripts/build-rag.mjs`)
+- **Security**: OWASP LLM Top 10 Guardrails, Edge Origin & Rate Limiting, Safe React Linkification
 - **Styling**: Modern Vanilla CSS, Glassmorphism, CSS Grid & Flexbox
 - **Icons**: Lucide React, Custom SVG Icons
-- **Deployment**: GitHub Pages / Cloudflare / Static Hosting
+- **Deployment**: Cloudflare Pages (Static Frontend + Edge Functions)
 
 ---
 

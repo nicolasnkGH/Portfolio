@@ -67,13 +67,13 @@ const pt = {
     profSummary: 'Engenheiro de Sistemas e DevOps com mais de 5 anos de experiência no design de infraestrutura corporativa nativa de nuvem e ambientes acelerados por GPU para aviação e serviços financeiros. Orquestra programas de infraestrutura multimilionários (mais de US$ 30 milhões) para companhias aéreas globais (Delta, United) e aeroportos. Altamente qualificado em orquestração de Kubernetes, migrações de nuvem híbrida, inferência de IA/ML de alta eficiência, segurança de confiança zero e automação de infraestrutura como código. Preparado para autonomia remota e liderança multifuncional.',
     skillsTitle: 'Habilidades Técnicas',
     skills: {
-      cloud: 'Nuvem & Plataforma', cloudDesc: 'AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), VMware, Terraform, Ansible, FinOps',
+      cloud: 'Nuvem & Plataforma', cloudDesc: 'AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), Cloudflare (Pages, Workers AI, Zero-Trust), VMware, Terraform, Ansible, FinOps',
       containers: 'Contêineres, OS & Virt', containersDesc: 'Kubernetes (EKS, AKS, Helm, kubectl, k9s, Lens IDE, Traefik, NGINX Ingress, MetalLB), Podman, Docker, Proxmox VE, LXC, Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough',
       cicd: 'CI/CD & Ferramentas', cicdDesc: 'Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA), Terraform, Ansible',
       os: 'Sistemas Operacionais', osDesc: 'Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough, Windows Server',
-      net: 'Redes & Segurança', netDesc: 'Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, segmentação de rede',
+      net: 'Redes & Segurança', netDesc: 'Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), OWASP LLM Top 10 Guardrails, Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, segmentação de rede',
       mon: 'Monitoramento & Observabilidade', monDesc: 'Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch',
-      db: 'Linguagens, Bancos de Dados & APIs', dbDesc: 'Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, Design & Integração de APIs',
+      db: 'Linguagens, Bancos, IA & APIs', dbDesc: 'Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, Serverless RAG, Cloudflare Workers AI, Design & Integração de APIs',
       prog: 'Programação', progDesc: 'Python, Java, JavaScript, React, HTML/CSS, Bash, PowerShell, SQL',
       tools: 'Colaboração & Ferramentas', toolsDesc: 'Git, Jira, Confluence, ServiceNow, Agile/Scrum'
     },
@@ -129,7 +129,7 @@ const pt = {
     proj: [
       { name: 'StarGazer', desc: 'Sistema de alerta de observação de estrelas full-stack usando GPS, APIs meteorológicas e arquitetura PWA para notificações das condições do céu em tempo real' },
       { name: 'Kubernetes Home Lab', desc: 'Cluster K8s auto-hospedado em Proxmox VE executando fluxos de trabalho GitOps, pilhas de monitoramento (Grafana/Prometheus) e serviços em contêiner' },
-      { name: 'Portfólio de Infraestrutura', desc: 'Portfólio interativo temático do Ubuntu construído com React, apresentando emulação de terminal e experiência de desktop Linux' }
+      { name: 'Portfólio de Infraestrutura & NicolAIs Bot', desc: 'Portfólio interativo em React temático do Ubuntu na Cloudflare Pages com emulação de terminal e NicolAIs Bot — um assistente RAG serverless com Cloudflare Workers AI (Llama 3.3 70B), indexação em tempo de build e guardrails OWASP LLM Top 10' }
     ]
   },
   browser: {

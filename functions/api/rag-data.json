@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:38:49.923Z",
+  "generatedAt": "2026-12-04T18:50:32.856Z",
   "chunks": [
     {
       "id": "profile-summary",
@@ -176,7 +176,7 @@
         "strength",
         "strengths"
       ],
-      "content": "Cloud & Platform: AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), VMware, Terraform, Ansible, FinOps. Containers, OS & Virt: Kubernetes (EKS, AKS, Helm, kubectl, k9s, Lens IDE, Traefik, NGINX Ingress, MetalLB), Podman, Docker, Proxmox VE, LXC, Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough. CI/CD & Tools: Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA), Terraform, Ansible. Security & Net: Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, network segmentation. Observability & Monitoring: Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch. Languages, DBs & APIs: Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, API Design & Integration."
+      "content": "Cloud & Platform: AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), Cloudflare (Pages, Workers AI, Zero-Trust), VMware, Terraform, Ansible, FinOps. Containers, OS & Virt: Kubernetes (EKS, AKS, Helm, kubectl, k9s, Lens IDE, Traefik, NGINX Ingress, MetalLB), Podman, Docker, Proxmox VE, LXC, Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough. CI/CD & Tools: Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA), Terraform, Ansible. Security & Net: Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), OWASP LLM Top 10 Guardrails, Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, network segmentation. Observability & Monitoring: Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch. Languages, DBs & AI/APIs: Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, Serverless RAG, Cloudflare Workers AI, API Design & Integration."
     },
     {
       "id": "personal-background",
@@ -210,7 +210,7 @@
         "proxmox",
         "networking"
       ],
-      "content": "Key Projects: StarGazer: Full-stack stargazing alert system using GPS, weather APIs, and PWA architecture for real-time sky condition notifications | Kubernetes Home Lab: Self-hosted K8s cluster on Proxmox VE running GitOps workflows, monitoring stacks (Grafana/Prometheus), and containerized services | Infrastructure Portfolio: Ubuntu-themed interactive portfolio built with React, featuring terminal emulation and Linux desktop experience. Additional highlights: Proxmox Automation — Automated deployment and maintenance scripts for Proxmox VE environments with cluster provisioning. Lab Networking — Custom routing, VLAN segregation, pfSense firewall policies, and monitoring infrastructure."
+      "content": "Key Projects: StarGazer: Full-stack stargazing alert system using GPS, weather APIs, and PWA architecture for real-time sky condition notifications | Kubernetes Home Lab: Self-hosted K8s cluster on Proxmox VE running GitOps workflows, monitoring stacks (Grafana/Prometheus), and containerized services | Infrastructure Portfolio & NicolAIs Bot: Ubuntu-themed interactive React OS portfolio on Cloudflare Pages featuring terminal emulation and NicolAIs Bot — a serverless RAG assistant powered by Cloudflare Workers AI (Llama 3.3 70B) with build-time GitHub/resume indexing and OWASP LLM Top 10 guardrails. Additional highlights: Proxmox Automation — Automated deployment and maintenance scripts for Proxmox VE environments with cluster provisioning. Lab Networking — Custom routing, VLAN segregation, pfSense firewall policies, and monitoring infrastructure."
     },
     {
       "id": "ai-homelab-platform",
