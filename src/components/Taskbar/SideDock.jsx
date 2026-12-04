@@ -10,7 +10,8 @@ import ResumeApp from '../../apps/ResumeApp/ResumeApp';
 import SettingsApp from '../../apps/SettingsApp/SettingsApp';
 import GamesFolderApp from '../../apps/GamesFolderApp/GamesFolderApp';
 import SpotifyApp from '../../apps/SpotifyApp/SpotifyApp';
-import { Gamepad2, Music } from 'lucide-react';
+import AiChatApp from '../../apps/AiChatApp/AiChatApp';
+import { Gamepad2, Music, Bot } from 'lucide-react';
 
 const apps = [
   {
@@ -84,6 +85,15 @@ const apps = [
     color: '#a371f7',
     bgColor: 'rgba(163,113,247,0.1)',
     tooltip: 'Play classic browser games'
+  },
+  {
+    id: 'ai-chat',
+    title: 'NicolAIs Bot',
+    icon: Bot,
+    component: AiChatApp,
+    color: '#58a6ff',
+    bgColor: 'rgba(88, 166, 255, 0.14)',
+    tooltip: 'AI Portfolio Assistant'
   },
   {
     id: 'spotify',

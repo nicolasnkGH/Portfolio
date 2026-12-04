@@ -25,6 +25,8 @@ const pt = {
     bootComplete: '[  OK  ] Carregando ambiente de desktop...',
     role: 'Engenheiro de Sistemas & DevOps',
     howToNavigate: '🖥️ Como Navegar Neste Portfólio',
+    navAi: 'NicolAIs Bot',
+    navAiDesc: 'Converse com meu assistente de IA no dock para perguntar sobre minha experiência em DevOps, Cloud e IA',
     navDock: 'Navegação',
     navDockDesc: 'Abra os apps usando os ícones do desktop, menu Atividades ou a barra lateral responsiva',
     navWindows: 'Janelas',
@@ -55,7 +57,8 @@ const pt = {
     settings: 'Configurações', settingsTooltip: 'Configuração do Sistema',
     trash: 'Lixeira', trashTooltip: 'Itens excluídos',
     games: 'Jogos', gamesTooltip: 'Jogue jogos clássicos de navegador',
-    spotify: 'Spotify', spotifyTooltip: 'Reprodutor de Música'
+    spotify: 'Spotify', spotifyTooltip: 'Reprodutor de Música',
+    aiChat: 'NicolAIs Bot', aiChatTooltip: 'Assistente de IA do Portfólio'
   },
   activities: { search: 'Digite para pesquisar...', showApplications: 'Mostrar Aplicativos' },
   resume: {
@@ -226,6 +229,36 @@ const pt = {
     guiOpen: 'Abrindo Navegador do Portfólio...',
     sudoMsg: 'Boa tentativa! Este incidente será reportado.',
     commandNotFound: 'comando não encontrado'
+  },
+  aiChat: {
+    title: 'NicolAIs Bot',
+    subtitle: 'Assistente de IA',
+    floatingSubtitle: 'Assistente de IA · Online',
+    expand: 'Abrir em janela completa',
+    callout: 'Pergunte sobre o trabalho de DevOps, Cloud e IA do Nicolas!',
+    greeting: 'Olá! Sou o NicolAIs Bot, o assistente de IA do portfólio do Nicolas. Pergunte sobre sua experiência com DevOps/Cloud, Kubernetes e Terraform, homelab de IA com GPUs ou como entrar em contato.',
+    placeholder: 'Pergunte sobre experiência, projetos ou stack do Nicolas...',
+    send: 'Enviar',
+    thinking: 'Pensando...',
+    reset: 'Reiniciar',
+    error: 'Desculpe, não foi possível gerar uma resposta agora.',
+    offlineFallback: 'Não foi possível conectar ao /api/chat. Nicolas é Engenheiro de Sistemas & DevOps (5+ anos) na ADB Safegate em Columbus, OH — entre em contato em careers@nick-t.net!'
+  },
+  tour: {
+    helpBtn: 'Guia de Navegação',
+    replay: 'Mostrar dicas de navegação',
+    stepLabel: 'Dica',
+    skip: 'Pular',
+    next: 'Próximo',
+    done: 'Entendi',
+    dockTitle: 'Dock de Apps',
+    dockDesc: 'Abra o Terminal, Navegador, Currículo, Diagnósticos ou o NicolAIs Bot pelo dock à esquerda.',
+    activitiesTitle: 'Menu Atividades',
+    activitiesDesc: 'Clique em Activities no canto superior esquerdo para pesquisar qualquer app.',
+    iconsTitle: 'Atalhos da Área de Trabalho',
+    iconsDesc: 'Clique nos ícones para abrir apps ou links externos (GitHub, LinkedIn, StarGazer), ou arraste.',
+    botTitle: 'Conheça o NicolAIs Bot',
+    botDesc: 'Clique no mascote pinguim a qualquer momento para perguntar sobre a experiência do Nicolas.'
   }
 };
 export default pt;

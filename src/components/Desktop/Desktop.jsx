@@ -16,6 +16,9 @@ import SettingsApp from '../../apps/SettingsApp/SettingsApp';
 import TrashApp from '../../apps/TrashApp/TrashApp';
 import GamesFolderApp from '../../apps/GamesFolderApp/GamesFolderApp';
 import SpotifyApp from '../../apps/SpotifyApp/SpotifyApp';
+import AiChatApp from '../../apps/AiChatApp/AiChatApp';
+import FloatingAiBot from '../FloatingAiBot/FloatingAiBot';
+import DesktopTour from './DesktopTour';
 
 /* ── Ubuntu Yaru-style SVG icons ── */
 const GithubIcon = () => (
@@ -355,23 +358,35 @@ const Desktop = () => {
         </div>
       )}
 
-      {/* Draggable Desktop Shortcut Icons */}
+      {/* Draggable Desktop Shortcut Icons (multi-column grid above footer & bot) */}
       <div className="os-desktop-icons-container">
-        {desktopShortcuts.map((shortcut, i) => (
-          <DesktopShortcut
-            key={shortcut.id}
-            shortcut={shortcut}
-            startX={iconStartX}
-            startY={20 + i * 90}
-            onClick={handleShortcutClick}
-          />
-        ))}
+        {desktopShortcuts.map((shortcut, i) => {
+          const vh = typeof window !== 'undefined' ? window.innerHeight : 900;
+          const rowsPerCol = Math.max(4, Math.floor((vh - 210) / 92));
+          const col = Math.floor(i / rowsPerCol);
+          const row = i % rowsPerCol;
+          const colX = Math.max(80, iconStartX - col * 105);
+          const rowY = 20 + row * 92;
+          return (
+            <DesktopShortcut
+              key={shortcut.id}
+              shortcut={shortcut}
+              startX={colX}
+              startY={rowY}
+              onClick={handleShortcutClick}
+            />
+          );
+        })}
       </div>
 
       {/* Render Open Windows */}
       {windows.map(win => (
         <Window key={win.id} windowInfo={win} />
       ))}
+
+      {/* Guided Navigation Tooltips & Floating NicolAIs Bot Mascot */}
+      <DesktopTour />
+      <FloatingAiBot />
 
       {/* Footer */}
       <div className="os-desktop-footer">
@@ -388,6 +403,7 @@ const Desktop = () => {
             <button className="os-footer-nav-link" onClick={() => openAppFromFooter('browser', BrowserApp, t('apps.browser'))}>{t('desktop.experience')}</button>
             <button className="os-footer-nav-link" onClick={() => openAppFromFooter('diagnostics', DiagnosticsApp, t('apps.diagnostics'))}>{t('desktop.skills')}</button>
             <button className="os-footer-nav-link" onClick={() => openAppFromFooter('terminal', TerminalApp, t('apps.terminal'))}>{t('desktop.terminal')}</button>
+            <button className="os-footer-nav-link" onClick={() => openAppFromFooter('ai-chat', AiChatApp, t('apps.aiChat'))}>{t('apps.aiChat')}</button>
             <button className="os-footer-nav-link" onClick={() => openAppFromFooter('contact', ContactApp, t('apps.contact'))}>{t('desktop.contact')}</button>
           </nav>
           <div className="os-footer-external">

@@ -25,6 +25,8 @@ const en = {
     bootComplete: '[  OK  ] Loading desktop environment...',
     role: 'Systems & DevOps Engineer',
     howToNavigate: '🖥️ How to Navigate This Portfolio',
+    navAi: 'NicolAIs Bot',
+    navAiDesc: 'Chat with my AI assistant in the dock to ask about my DevOps, Cloud & GPU AI experience',
     navDock: 'Navigation',
     navDockDesc: 'Launch apps via desktop icons, top-left Activities menu, or the responsive side dock',
     navWindows: 'Windows',
@@ -55,7 +57,8 @@ const en = {
     settings: 'Settings', settingsTooltip: 'System Configuration',
     trash: 'Trash', trashTooltip: 'Deleted items',
     games: 'Games', gamesTooltip: 'Play classic browser games',
-    spotify: 'Spotify', spotifyTooltip: 'Music Player'
+    spotify: 'Spotify', spotifyTooltip: 'Music Player',
+    aiChat: 'NicolAIs Bot', aiChatTooltip: 'AI Portfolio Assistant'
   },
   activities: { search: 'Type to Search...', showApplications: 'Show Applications' },
   resume: {
@@ -226,6 +229,36 @@ const en = {
     guiOpen: 'Opening Portfolio Browser...',
     sudoMsg: 'Nice try! This incident will be reported.',
     commandNotFound: 'command not found'
+  },
+  aiChat: {
+    title: 'NicolAIs Bot',
+    subtitle: 'Portfolio Assistant',
+    floatingSubtitle: 'AI Assistant · Online',
+    expand: 'Open in full window',
+    callout: 'Ask me about Nicolas’s DevOps, Cloud & GPU AI work!',
+    greeting: "Hi! I'm NicolAIs Bot, Nicolas's AI portfolio assistant. Ask me about his DevOps/Cloud experience, Kubernetes & Terraform work, GPU AI homelab, or how to get in touch.",
+    placeholder: 'Ask about Nicolas’s experience, projects, or stack...',
+    send: 'Send',
+    thinking: 'Thinking...',
+    reset: 'Reset',
+    error: 'Sorry, I could not generate a response right now.',
+    offlineFallback: 'Could not reach /api/chat. Nicolas is a Systems & DevOps Engineer (5+ yrs) at ADB Safegate in Columbus, OH—feel free to reach out at careers@nick-t.net!'
+  },
+  tour: {
+    helpBtn: 'Navigation Guide',
+    replay: 'Show navigation tips',
+    stepLabel: 'Tip',
+    skip: 'Skip',
+    next: 'Next',
+    done: 'Got it',
+    dockTitle: 'App Dock',
+    dockDesc: 'Launch Terminal, Portfolio Browser, Resume, System Diagnostics, or NicolAIs Bot from the left dock.',
+    activitiesTitle: 'Activities Menu',
+    activitiesDesc: 'Click Activities at the top-left to search and launch any app.',
+    iconsTitle: 'Desktop Shortcuts',
+    iconsDesc: 'Click shortcuts to open apps or external links (GitHub, LinkedIn, StarGazer), or drag to rearrange.',
+    botTitle: 'Meet NicolAIs Bot',
+    botDesc: 'Click the penguin mascot anytime to ask questions about Nicolas’s background and AI stack.'
   }
 };
 export default en;
