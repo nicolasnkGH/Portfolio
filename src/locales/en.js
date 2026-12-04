@@ -67,13 +67,13 @@ const en = {
     profSummary: 'Systems & DevOps Engineer with 5+ years designing enterprise-grade, cloud-native infrastructure and GPU-accelerated environments for aviation and financial services. Orchestrates multi-million dollar infrastructure programs ($30M+) supporting global airlines (Delta, United) and airports. Highly skilled in Kubernetes orchestration, hybrid cloud migrations, high-efficiency AI/ML inference serving, zero-trust security, and infrastructure-as-code automation. Built for remote autonomy and cross-functional leadership.',
     skillsTitle: 'Technical Skills',
     skills: {
-      cloud: 'Cloud & Platform', cloudDesc: 'AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), VMware, Terraform, Ansible, FinOps',
+      cloud: 'Cloud & Platform', cloudDesc: 'AWS (EKS, VPC, Route 53, Transit Gateway, Direct Connect), Azure (VM, VNet, NSG, Entra ID), Google Cloud (GCP), Cloudflare (Pages, Workers AI, Zero-Trust), VMware, Terraform, Ansible, FinOps',
       containers: 'Containers, OS & Virt', containersDesc: 'Kubernetes (EKS, AKS, Helm, kubectl, k9s, Lens IDE, Traefik, NGINX Ingress, MetalLB), Podman, Docker, Proxmox VE, LXC, Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough',
       cicd: 'CI/CD & Tools', cicdDesc: 'Git, GitHub Actions, GitLab CI, Jenkins, Azure DevOps, ArgoCD, Trivy, Open Policy Agent (OPA), Terraform, Ansible',
       os: 'Operating Systems', osDesc: 'Linux (RHEL, Ubuntu), Systemd, ZFS, PCIe GPU Passthrough, Windows Server',
-      net: 'Security & Net', netDesc: 'Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, network segmentation',
+      net: 'Security & Net', netDesc: 'Keycloak, SAML/LDAP/AD, IAM (RBAC, Least Privilege), SSSD / Kerberos, TLS, Cloudflare Zero-Trust (Tunnels, mTLS), OWASP LLM Top 10 Guardrails, Secrets Management (AWS/Azure/GitHub Secrets, HashiCorp Vault), UniFi, Technitium DNS, Apache Guacamole, Nginx Proxy Manager, network segmentation',
       mon: 'Observability & Monitoring', monDesc: 'Prometheus, Grafana, Loki, Zabbix, AWS CloudWatch',
-      db: 'Languages, DBs & APIs', dbDesc: 'Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, API Design & Integration',
+      db: 'Languages, DBs & AI/APIs', dbDesc: 'Python, Java, JavaScript, React, HTML/CSS, PowerShell, Bash, SQL, MySQL, PostgreSQL, Redis, Amazon Aurora, MQTT, Serverless RAG, Cloudflare Workers AI, API Design & Integration',
       prog: 'Programming & Logic', progDesc: 'Python, Java, JavaScript, React, HTML/CSS, Bash, PowerShell, SQL',
       tools: 'Collaboration & Tools', toolsDesc: 'Git, Jira, Confluence, ServiceNow, Agile/Scrum'
     },
@@ -129,7 +129,7 @@ const en = {
     proj: [
       { name: 'StarGazer', desc: 'Full-stack stargazing alert system using GPS, weather APIs, and PWA architecture for real-time sky condition notifications' },
       { name: 'Kubernetes Home Lab', desc: 'Self-hosted K8s cluster on Proxmox VE running GitOps workflows, monitoring stacks (Grafana/Prometheus), and containerized services' },
-      { name: 'Infrastructure Portfolio', desc: 'Ubuntu-themed interactive portfolio built with React, featuring terminal emulation and Linux desktop experience' }
+      { name: 'Infrastructure Portfolio & NicolAIs Bot', desc: 'Ubuntu-themed interactive React OS portfolio on Cloudflare Pages featuring terminal emulation and NicolAIs Bot — a serverless RAG assistant powered by Cloudflare Workers AI (Llama 3.3 70B) with build-time GitHub/resume indexing and OWASP LLM Top 10 guardrails' }
     ]
   },
   browser: {
